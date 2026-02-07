@@ -1,0 +1,114 @@
+{
+  "id": "lucasartiessentials",
+  "title": "Lucasarti Essentials",
+  "description": "Alcuni strumenti utili per il DM",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Lucasarti",
+      "discord": "lucasarti",
+      "url": "https://www.github.com/lucasartigit/lucasartiessentials",
+      "flags": {}
+    }
+  ],
+  "compatibility": {
+    "minimum": "0.8.6",
+    "verified": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "4.1.2",
+          "maximum": "5.9.99"
+        }
+  "packs": [
+        {
+      "name": "module-elementi-terreno",
+      "label": "Elementi di terreno",
+      "path": "packs/elementiterreno",
+      "type": "Actor",
+      "system": "dnd5e",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "module-oggetti",
+      "label": "Oggetti",
+      "path": "packs/oggetti",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "module-classi-seguaci",
+      "label": "Classi Seguaci",
+      "path": "packs/classi-seguaci",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "module-privilegi-seguaci",
+      "label": "Privilegi seguaci",
+      "path": "packs/privilegi-seguaci",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "module-note",
+      "label": "Note",
+      "path": "packs/note",
+      "type": "JournalEntry",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "module-tabelle",
+      "label": "Tabelle",
+      "path": "packs/tabelle",
+      "type": "RollTable",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+   {
+      "name": "module-venditori",
+      "label": "Venditori",
+      "path": "packs/personaggi",
+      "type": "Actor",
+      "system": "dnd5e",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "manifest": "https://lucasartigit.github.io/lucasartiessentials/blob/master/module.json",
+  "download": "https://lucasartigit.github.io/lucasartiessentials/blob/master/lucasarti-essentials.zip",
+  "flags": {}
+}
