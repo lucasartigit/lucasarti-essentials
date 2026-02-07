@@ -7,7 +7,7 @@
     {
       "name": "Lucasarti",
       "discord": "lucasarti",
-      "url": "https://www.github.com/lucasartigit/lucasartiessentials",
+      "url": "https://www.github.com/lucasartigit/lucasarti-essentials",
       "flags": {}
     }
   ],
@@ -108,7 +108,7 @@
       }
     }
   ],
-  "manifest": "https://lucasartigit.github.io/lucasartiessentials/blob/master/module.json",
-  "download": "https://lucasartigit.github.io/lucasartiessentials/blob/master/lucasarti-essentials.zip",
+  "manifest": "https://lucasartigit.github.io/lucasarti-essentials/blob/master/module.json",
+  "download": "https://lucasartigit.github.io/lucasarti-essentials/blob/master/lucasarti-essentials.zip",
   "flags": {}
 }
